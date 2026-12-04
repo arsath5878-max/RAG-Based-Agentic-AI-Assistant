@@ -1,0 +1,1 @@
+User-provided files read by the Document Tool for a particular request.
